@@ -10,7 +10,7 @@ These are replications of models presented in journal articles (names indicate t
 
 Lengnick2013
 ----------
-This is the latest and the best part of the collection, an accurate replication of [Lengnick (2013)](https://ideas.repec.org/p/zbw/cauewp/201104.html). The output and code has been compared with the source code and output of the original program. During the replication process I found strange behavior in the model's labor market. The bad behavior was not mentioned in the article, and it makes the model questionable.
+This is the latest and the best part of the collection, an accurate replication of [Lengnick (2013)](https://ideas.repec.org/p/zbw/cauewp/201104.html). The output and code has been compared with the source code and output of the original program. During the replication process I found strange behavior in the model's labor market. The bad behavior was not mentioned in the article, and it makes the whole model questionable.
 
 
 Gaffeo2008
